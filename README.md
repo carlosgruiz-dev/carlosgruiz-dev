@@ -6,12 +6,12 @@ Systems Engineer with a proven track record in the geospatial and Big Data ecosy
 
 ## Core Stack
 
-- **Programming & Frameworks:** Python, FastAPI, SQLAlchemy, Jupyter Notebook, Pandas, GeoPandas
+- **Programming & Frameworks:** Java, Quarkus, Python, FastAPI, SQLAlchemy, Jupyter Notebook, Pandas, GeoPandas
 - **GIS & Geospatial:** ArcGIS Pro, ArcGIS Online, ArcGIS Enterprise, ArcGIS API for Python, ArcGIS REST API, ArcGIS Dashboards, ArcGIS Survey123, ArcGIS Notebooks, QGIS, PostGIS, GDAL
 - **Data Engineering & Cloud:** Apache Airflow, Amazon Athena, DuckDB, ETL, Data Processing, Process Automation
 - **Databases:** PostgreSQL, MySQL, MongoDB
 - **DevOps, Integration & Observability:** Docker, Grafana, Grafana Loki, Grafana Alloy, Git, Systems Integration
-- **Operating Systems:** Linux
+- **Operating Systems:** Linux, Windows, MacOS
 
 ## Connect
 
